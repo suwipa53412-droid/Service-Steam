@@ -11,7 +11,7 @@ export default function Header({ index, services }: { index: SearchItem[]; servi
       <div className="max-w-[1400px] mx-auto flex items-center gap-3 px-4 h-16">
         <MobileNav services={services} />
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
-          <span className="grid place-items-center w-9 h-9 rounded-lg bg-accent text-white">
+          <span className="grid place-items-center w-9 h-9 rounded-lg bg-gradient-to-br from-purple-600 to-pink-500 text-white shadow-sm">
             <BookOpenCheck size={20} />
           </span>
           <span className="hidden md:block leading-tight">

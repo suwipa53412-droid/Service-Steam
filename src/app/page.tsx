@@ -11,7 +11,7 @@ export default function Home() {
     <div className="max-w-5xl mx-auto">
       {/* Hero */}
       <section className="mb-8">
-        <span className="inline-flex items-center gap-1.5 text-xs text-accent bg-accent-soft/50 rounded-full px-3 py-1">
+        <span className="inline-flex items-center gap-1.5 text-xs text-accent bg-gradient-to-r from-purple-500/15 to-pink-500/15 border border-accent/20 rounded-full px-3 py-1">
           <FileText size={13} /> คู่มือบริการ · ปรับปรุงล่าสุด {SITE.updated}
         </span>
         <h1 className="text-3xl sm:text-4xl font-bold mt-4 leading-tight">{SITE.name}</h1>
